@@ -78,7 +78,7 @@ DevOps & Tooling:
 Project Name | Description |
 | :--- | :--- |
 | **[GRIT](https://github.com/alx-sch/GRIT)** | A production-grade social event platform featuring real-time chat, interactive maps, and an invite system. Engineered as a fully type-safe Turborepo monorepo utilizing React, NestJS, Prisma, PostgreSQL, Socket.IO, and MinIO storage. |
-| **[DocVision](https://github.com/alx-sch/pdf-vision-ocr)** | Provider-agnostic CLI tool that uses Vision-Language Models to convert dense clinical guidelines and scanned HR documents into structured, RAG-ready Markdown—preserving nested tables, decision flowcharts, and handwriting with checkpointed batch resume. |
+| **[DocVision](https://github.com/alx-sch/pdf-vision-ocr)** | CLI tool that uses AI vision models to extract clean, structured text from complex PDFs (such as medical guidelines or scanned HR files), preserving tables, flowcharts, and handwriting for downstream RAG pipelines. |
 | **[Fractal-ISPC](https://github.com/alx-sch/NewtonFractal-ISPC)** | Parallelized Newton fractal visualizer using ISPC and C++ for high-performance graphics. This project tackles the challenges of low-level optimization and parallel computing to achieve high-performance results. |
 | **[nostr-nomad](https://github.com/alx-sch/nostr-nomad)** | A Python tool for migrating Substack content to the decentralized [nostr](https://nostr.org/) network. Features automated image rehosting to ensure full data ownership and platform independence for creators. |
 | **[IRC Server](https://github.com/alx-sch/IRC_server)** | A robust C++ chat server supporting concurrent clients through non-blocking I/O. Built from the ground up adhering to the RFC 1459 technical specifications. |
